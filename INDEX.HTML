@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title> 
+  <style>
+    table{
+        border-collapse: collapse;
+      margin: 25px auto;
+      max-width: 90%;
+      width: 100%;
+      
+    }
+    caption {
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 2em;
+    }
+      th {
+      padding: 5px; 
+      text-align: center;
+      border: 2px solid black;
+    }
+    td{
+        border: 2px;
+    }
+    .head{
+      background-color:rgb(70, 172, 99);
+      color: black;
+    }
+    .abc:hover{
+      background-color:rgba(243, 241, 135, 0.9);
+    }
+    .aft:hover{
+      background-color: rgb(216, 206, 148);
+    }
+    .eve:hover{
+      background-color: rgb(221, 243, 136);
+    }
+  td{
+    padding: 20px 10px;
+    border: 2px solid black;
+  }
+  .xyz[colspan],.xyz[rowspan]{
+    background-color:rgb(180, 225, 212) ;
+    text-align: center;
+  }
+  .xyz[colspan]:hover,.xyz[rowspan]:hover{
+    background-color: rgb(35, 133, 123);
+    text-align: center;
+  }
+  .ddd{
+    text-align: center;
+  }
+  table tbody tr:nth-child(even){
+    background-color: rgb(236, 250, 223);
+  }
+  th {
+      padding: 5px;;
+      background-color: #90c5be; 
+      text-align: center;
+      border: 2px solid black;
+    }
+    .comment{
+      text-align: center;
+      background-color: rgb(127, 167, 153);
+    }
+  </style>
+</head>
+<body>
+  <table   >
+    <caption>Team Beeta-Weekly Work Schedule</caption>
+     <thead>
+      <tr colspan="7" >
+      <th colspan="7" class="head"  >  <h3>  Team	Beeta	Weekly	Schedule</h3></th>
+    </tr>
+     </thead>
+     <tbody>
+      <tr   >
+      <th  >Shift</th>
+      <th  >Monday</th>
+      <th >Tuesday</th>
+      <th  >Wednesday</th>
+      <th  >Thrusday</th>
+      <th  >Friday</th>
+      <th  >Saturday</th>
+    </tr>
+    <tr class="abc">
+      <td class="ddd", class="mmm"><b>Morning</b></td>
+      <td class="xyz" colspan="2">Sprint Planing</td>
+      <td class="xyz" rowspan="2">Team Sync</td>
+      <td >Documentation</td>
+      <td>Testing</td>
+      <td>Deployment</td>
+    </tr>
+    <tr class="aft" >
+      <td class="ddd" , class="mmm" > <b>Afternoon</b></td>
+      <td>Code Review</td>
+      <td>Development</td>
+      <td class="xyz" colspan="2">Client Calls</td>
+      <td class="xyz" rowspan="2">Wrap-up</td>
+    </tr>
+    <tr class="eve" >
+      <td class="ddd", class="mmm"><b>Evening</b></td>
+      <td>Learning</td>
+      <td>Prototype </td>
+      <td>Brainstorm</td>
+      <td>Deployment</td>
+      <td>Lunch</td>
+    </tr>
+    <tr >
+      <td class="comment" colspan="7">All	times	are	in	IST</td>
+    </tr>
+     </tbody>
+
+
+  </table>
+</body>
+</html>
